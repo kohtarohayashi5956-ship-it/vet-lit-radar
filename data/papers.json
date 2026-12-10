@@ -4486,5 +4486,38 @@
     "authors": "Callaghan TJ et al.",
     "topic": "消化器",
     "date_added": "2026-12-08"
+  },
+  {
+    "pmid": "43156574",
+    "title": "Evaluation of urine glutathione peroxidase 4 in dogs with chronic kidney disease.",
+    "abstract": "INTRODUCTION: Ferroptosis is a regulated cell death pathway triggered by iron-dependent lipid peroxidation and this causes subsequent membrane damage. By reducing lipid peroxides, GPX4 functions as a critical antioxidant enzyme and a key regulator of ferroptosis.\nAIMS: The role of GPX4 in dogs with chronic kidney disease (CKD) remains unknown. This study investigated the association between urine GPX4 concentration and CKD severity.\nMETHODS: Urine GPX4 concentrations were measured using a commercial canine ELISA kit, and the urine GPX4-to-creatinine ratio (UGCR) was calculated for 21 healthy dogs, 47 dogs with CKD, and 11 dogs with acute-on-chronic kidney disease (ACKD).\nRESULTS: Urine GPX4 concentrations were lower in dogs with early-stage CKD (IRIS stage 2 and 3; median [IQR], 6.4 [4.76-12.66]ng/mL) than in healthy controls (16.11 [12.16-19.13]ng/mL). After normalization against urine creatinine, UGCR was significantly higher in dogs with late-stage CKD (IRIS stages 3 and 4; 0.93 [0.21-3.08] × 10-4) than in both healthy controls (0.063 [0.04-0.09] × 10-4) and dogs with early-stage CKD (0.129 [0.056-0.40]; p < 0.001). UGCR was positively correlated with age, BUN, creatinine, phosphate, potassium, and UPC, while it was negatively correlated with hematocrit, hemoglobin, RBC count, and albumin (all p < 0.05). UGCR was also significantly associated with proteinuria, hypertension, and anemia (all p < 0.05), but not with iron supplementation.\nCONCLUSION AND CLINICAL IMPORTANCE: UGCR increased with the severity of CKD and was significantly associated with markers linked to renal dysfunction and proteinuria. These findings suggest that urine GPX4 may serve as a novel biomarker for monitoring renal deterioration in dogs with CKD.",
+    "journal": "Front Vet Sci",
+    "year": "2026",
+    "doi": "10.3389/fvets.2026.2014968",
+    "authors": "Hsu WL et al.",
+    "topic": "腎臓",
+    "date_added": "2026-12-10"
+  },
+  {
+    "pmid": "43155776",
+    "title": "Influence of therapeutic protocols and clinicopathological parameters on survival of dogs with leishmaniasis.",
+    "abstract": "BACKGROUND: Visceral leishmaniasis (VL) is a neglected disease caused by the protozoan Leishmania infantum, characterized by high lethality and predominantly affecting populations in conditions of social vulnerability. In Brazil, domestic dogs are the main urban reservoirs, and the treatment of canine infection is debated due to the absence of parasitological cure and the high cost of treatment. This study aimed to evaluate the survival of dogs with canine leishmaniasis (LCan) treated with two therapeutic protocols and to assess the impact of clinical and laboratory variables on canine survival.\nMETHODS: This prospective observational cohort study was conducted with 71 dogs treated at the Veterinary Hospital of UFMT-Cuiabá. The dogs were treated with a combination of miltefosine and allopurinol or with allopurinol monotherapy and were clinically followed up and monitored through laboratory examinations. Survival curves were analyzed using the Kaplan-Meier method and Cox regression.\nRESULTS: The results showed that the combination of miltefosine and allopurinol was associated with higher survival compared with monotherapy, with a 720-day survival probability of 71.5% versus 46.5%, respectively. In the Cox regression with time-dependent covariates, an increased risk of death was associated with a body condition score ≤ 2, a clinical severity score ≥ 17, anemia, azotemia, hypoalbuminemia, and reduced albumin-to-globulin ratio. Thrombocytopenia and hyperglobulinemia were not associated with the risk of death.\nCONCLUSIONS: It is concluded that the body condition score, clinical severity score, anemia, azotemia, hypoalbuminemia, and decreased albumin-to-globulin ratio determine survival and prognosis. Low treatment adherence remains a challenge in LCan.",
+    "journal": "BMC Vet Res",
+    "year": "2026",
+    "doi": "10.1186/s12917-026-05902-0",
+    "authors": "de Freitas MN et al.",
+    "topic": "肥満/体重管理",
+    "date_added": "2026-12-10"
+  },
+  {
+    "pmid": "43155764",
+    "title": "Applicability of B-mode ultrasound, Doppler, and ARFI elastography in the diagnosis and therapeutic monitoring of multicentric lymphoma in dogs.",
+    "abstract": "BACKGROUND: High-grade multicentric B-cell lymphoma is one of the most common and clinically aggressive forms of canine lymphoma. Although most dogs initially respond to polychemotherapy, relapse is common and is thought to result from persistence of minimal residual disease. Current response evaluation methods based on caliper measurements may fail to detect early relapse. This prospective study aimed to evaluate the clinical utility of B-mode, Doppler ultrasonography, and Acoustic Radiation Force Impulse (ARFI) elastography for the diagnosis and therapeutic monitoring of multicentric B-cell lymphoma in dogs and to investigate their association with histopathological, immunohistochemical (IHC), and clinical findings.\nRESULTS: Twenty dogs with lymphoma and sixteen healthy control dogs were prospectively evaluated. Lymph node morphology, echotexture, vascularization, and shear-wave velocity (SWV) were analyzed by ultrasonography at different time points before and during CHOP chemotherapy in dogs with lymphoma. At diagnosis, lymph nodes from dogs with lymphoma were rounder, more heterogeneous, and stiffer than those from healthy controls (p < 0.001). During treatment, SWV significantly decreased in dogs achieving a complete response (p = 0.033) and increased again at relapse. An SWV cut-off value > 3.11 m/s measured at diagnosis predicted shorter survival (HR = 6.27; p = 0.006). Collagen analysis demonstrated a predominance of immature type III collagen and a lower proportion of mature type I collagen in the lymphoma group (p = 0.021).\nCONCLUSIONS: These findings suggest that ARFI elastography and Doppler ultrasonography may represent valuable non-invasive imaging tools for monitoring therapeutic response and prognosis in canine multicentric lymphoma. Increased lymph node stiffness was associated with poorer outcomes and may indicate disease relapse.",
+    "journal": "BMC Vet Res",
+    "year": "2026",
+    "doi": "10.1186/s12917-026-05788-y",
+    "authors": "do Carmo Pereira Rocha M et al.",
+    "topic": "リンパ腫",
+    "date_added": "2026-12-10"
   }
 ]
