@@ -4519,5 +4519,38 @@
     "authors": "do Carmo Pereira Rocha M et al.",
     "topic": "リンパ腫",
     "date_added": "2026-12-10"
+  },
+  {
+    "pmid": "43172320",
+    "title": "Feline renal fusion (horseshoe kidney) with ureteral obstruction: CT and intraoperative findings.",
+    "abstract": "",
+    "journal": "J Small Anim Pract",
+    "year": "2026",
+    "doi": "10.1111/jsap.70232",
+    "authors": "Myung H et al.",
+    "topic": "腎臓",
+    "date_added": "2026-12-12"
+  },
+  {
+    "pmid": "43171743",
+    "title": "Carbapenem-resistant Enterobacterales infections in 6 dogs at a tertiary veterinary teaching hospital.",
+    "abstract": "OBJECTIVE: To describe the clinical, epidemiologic, antimicrobial susceptibility, and targeted molecular characteristics of carbapenem-resistant Enterobacterales (CRE) recovered from dogs at a tertiary veterinary teaching hospital.\nANIMALS: 6 client-owned dogs identified retrospectively from records from 2021 through 2023. Inclusion required clinically relevant Enterobacterales recovery and confirmatory meropenem MIC ≥ 4 μg/mL by gradient diffusion.\nCLINICAL PRESENTATION: Median age was 9.7 years (range, 0.6 to 14.2 years), median body weight was 11.9 kg (range, 3.4 to 35.0 kg), and 5 dogs were female. Presentations included urinary tract infection (n = 3), aspiration pneumonia, necrotic skin infection, and gastrointestinal disease with postmortem CRE recovery. Physical examination abnormalities reflected the concurrent neurologic, respiratory, cutaneous, or systemic disease.\nRESULTS: 7 CRE isolates were recovered: 3 Klebsiella pneumoniae, 3 Enterobacter cloacae complex, and 1 Escherichia coli. Five dogs had documented exposure to both enrofloxacin and a potentiated aminopenicillin; no carbapenem use was documented. Six of 7 isolates were susceptible to amikacin; all were resistant to enrofloxacin, marbofloxacin, and gentamicin. Active infection was supported in 5 dogs but remained uncertain in the postmortem case. Five dogs were euthanized, including 4 before CRE-directed therapy could be initiated. The only dog alive at 30-day follow-up had a urinary tract infection treated with trimethoprim-sulfamethoxazole and improved clinically. Six isolates were sequenced; all carried blaNDM-5, with ST307 K pneumoniae and ST171 E cloacae complex.\nCLINICAL RELEVANCE: Carbapenem-resistant Enterobacterales in dogs can retain susceptibility to conventional veterinary antimicrobials despite extensive resistance. Confirmed CRE should prompt laboratory-clinician communication, susceptibility-guided treatment, stewardship review, and infection-control measures.",
+    "journal": "Am J Vet Res",
+    "year": "2026",
+    "doi": "10.2460/ajvr.26.10.0423",
+    "authors": "Brookshire WC et al.",
+    "topic": "消化器",
+    "date_added": "2026-12-12"
+  },
+  {
+    "pmid": "43171735",
+    "title": "Population pharmacokinetic modeling shows markedly reduced ampicillin clearance in dogs with oliguric acute kidney injury given ampicillin-sulbactam.",
+    "abstract": "OBJECTIVE: To characterize the population pharmacokinetics (PK) of IV ampicillin, administered as ampicillin-sulbactam (Unacim; 2:1; 22 mg/kg of ampicillin, q 8 h), in dogs with oliguric acute kidney injury (OAKI) and to assess pharmacodynamic target attainment of a lower dosage with Monte Carlo simulations.\nMETHODS: In this prospective study, client-owned dogs with OAKI of suspected or confirmed infectious etiology (from February 2024 through December 2025) received ampicillin-sulbactam IV every 8 hours, and plasma ampicillin concentrations were measured over 16 hours. Plasma creatinine was measured the same day. Data were pooled with those from nonazotemic dogs without AKI (NAKI) in a population pharmacokinetic model, and Monte Carlo simulations assessed pharmacodynamic target attainment for 10 mg/kg IV every 24 hours.\nRESULTS: 15 OAKI and 20 NAKI dogs were included. Ampicillin clearance was markedly reduced in OAKI compared with NAKI dogs (median, 31.4 mL/kg/h [IQR, 22.0 to 40.4] vs 212.4 mL/kg/h [IQR, 167.7 to 320.3]), with prolonged elimination half-life (median, 13.5 hours [IQR, 8.7 to 15.9]). Same-day plasma creatinine was the only covariate of clearance. Ampicillin concentrations remained above 8 µg/mL throughout the dosing interval. Simulated 10 mg/kg every 24 hours maintained free concentrations above an MIC of 0.25 µg/mL throughout the dosing interval.\nCONCLUSIONS: Standard dosing (22 mg/kg, IV, q 8 h) in OAKI results in potentially toxic exposure. Simulations of 10 mg/kg IV every 24 hours attained pharmacodynamic targets with minimal accumulation.\nCLINICAL RELEVANCE: In dogs with OAKI, 10 mg/kg IV ampicillin every 24 hours may maintain target attainment for susceptible pathogens while minimizing supratherapeutic exposure.",
+    "journal": "Am J Vet Res",
+    "year": "2026",
+    "doi": "10.2460/ajvr.26.09.0400",
+    "authors": "André A et al.",
+    "topic": "腎臓",
+    "date_added": "2026-12-12"
   }
 ]
