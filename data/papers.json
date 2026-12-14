@@ -4552,5 +4552,27 @@
     "authors": "André A et al.",
     "topic": "腎臓",
     "date_added": "2026-12-12"
+  },
+  {
+    "pmid": "43180010",
+    "title": "Sympathetic alterations characterized by decreased expression of tyrosine hydroxylase and adrenergic receptors associated with chronic inflammation in feline ureteral obstruction.",
+    "abstract": "BACKGROUND: Feline ureteral obstruction is a prevalent cause of acute and chronic kidney injury. Medical management using α1-adrenergic receptor (ADRA1) antagonists has been proposed for calculus expulsion; however, their localization and sympathetic innervation mechanisms in feline ureters remain poorly understood. Here, we characterized the histopathological changes and the sympathetic nervous system profiles, specifically ADRA1 expression and localization, in obstructed feline ureters.\nMETHODS: Obstructed feline ureters were harvested and segmented into proximal obstructed and distal non-obstructed portions (internal controls) for histopathological and molecular analyses. Along with RNA sequencing, in situ hybridization (ISH) localized ADRA1 subtypes (ADRA1A/B/D) in histologically normal ureters.\nRESULTS: Obstructed portions exhibited chronic inflammation and fibrosis, characterized by IBA1+macrophage infiltration and type I-rich collagen fiber deposition, particularly in the adventitia. Regarding the sympathetic nervous system, mRNA levels of tyrosine hydroxylase (TH; a sympathetic nerve marker) and ADRA1A (variants 1, 2, 4-6, 8) were significantly downregulated in obstructed portions. Although TH+sympathetic nerve fibers predominated in the submucosa and adventitia, their architecture was comparable between portions. ISH signals for all ADRA1 subtypes in feline normal ureters were localized predominantly within arteriolar smooth muscle cells of the adventitia, rather than the ureteral muscular cells. Arteriolar density did not differ between portions, indicating that downregulation reflects functional suppression rather than reduced vascularity CONCLUSIONS: Obstructed feline ureters show chronic inflammation and downregulation of TH and ADRA1A. Predominant ADRA1 localization to arterioles suggests that ADRA1 antagonists influence motility indirectly through hemodynamic alterations. Thus, this receptor downregulation highlights the need for stage-dependent therapeutic strategies.",
+    "journal": "Vet J",
+    "year": "2026",
+    "doi": "10.1016/j.tvjl.2026.106999",
+    "authors": "Oe S et al.",
+    "topic": "腎臓",
+    "date_added": "2026-12-14"
+  },
+  {
+    "pmid": "43178504",
+    "title": "Circulating microRNAs as noninvasive biomarkers for canine hepatotoxicity and hepatobiliary disease: current evidence from experimental injury models, spontaneous hepatopathies and congenital vascular disorders, and translational challenges.",
+    "abstract": "Hepatotoxicity remains one of the most frequent adverse findings in beagle dog repeat-dose toxicology studies and poses a major diagnostic challenge in companion-animal clinical practice. Conventional serum biochemistry and liver histopathology have notable limitations for early detection of liver damage: serum enzyme elevation typically occurs after substantial parenchymal injury, whereas liver biopsy is invasive and unsuitable for repeated longitudinal monitoring. Circulating microRNAs (miRNAs) have drawn growing attention as candidate noninvasive biomarkers to fill this diagnostic gap. This narrative review synthesizes current evidence for circulating miRNAs in canine hepatotoxicity and hepatobiliary disease, focusing primarily on experimental hepatocellular injury models. Existing data indicate that serum miR-122 increases prior to alanine aminotransferase (ALT)/aspartate aminotransferase (AST) elevation during acute hepatocellular necrosis, with reported fold changes ranging from 6.3-to 712.1-fold depending on the toxicant and dose. Distinct miRNA profiles are associated with different types of hepatic injury and hepatobiliary disease: miR-122, miR-21 and miR-222 demonstrate specific elevations in dogs with gallbladder mucocele in the setting of cholestatic biliary disease; circulating miR-34a is upregulated in dogs with cholelithiasis accompanied by hepatic steatosis or fibrosis, and in selected subtypes of congenital portosystemic shunts; circulating miR-29a is linked to hepatic fibrosis, with upregulation in dogs that contrasts with the downregulation reported in humans. The diagnostic performance of miR-122 in dogs with liver disease achieves a receiver operating characteristic area under the curve (AUC-ROC) of 0.93, with 77% sensitivity and 97% specificity at the established upper reference limit. Nevertheless, several practical barriers hinder clinical and toxicological translation, including interlaboratory variation in detection workflows, hemolysis-induced analytical bias, lack of breed-specific reference intervals, and limited multicenter validation from adequately sized cohorts. Harmonized assay protocols, prospective multicohort validation, and development of point-of-care testing platforms will be required before miRNA panels can be widely adopted in routine veterinary diagnostic and safety assessment workflows.",
+    "journal": "Front Vet Sci",
+    "year": "2026",
+    "doi": "10.3389/fvets.2026.2004642",
+    "authors": "Yufa M et al.",
+    "topic": "肝胆膵",
+    "date_added": "2026-12-14"
   }
 ]
