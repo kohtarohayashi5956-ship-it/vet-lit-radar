@@ -4574,5 +4574,16 @@
     "authors": "Yufa M et al.",
     "topic": "肝胆膵",
     "date_added": "2026-12-14"
+  },
+  {
+    "pmid": "43189069",
+    "title": "Urinary biomarkers for assessing renal damage and fibrosis severity in cats with different stages of chronic kidney disease.",
+    "abstract": "BACKGROUND: Fibroblast growth factor-23 (FGF-23), together with the transforming growth factor-β1 (TGF-β)/Smad signalling pathway, plays a crucial role in renal fibrosis. This study aimed to evaluate the relationship between serum and urine biomarkers in cats with different stages of chronic kidney disease (CKD) and investigate the roles of FGF-23, TGF-β and peroxisome proliferator-activated receptor gamma coactivator-1 alpha (PGC-1α) in the assessment of renal damage and fibrosis.\nMETHODS: Thirty-four cats were enrolled: eight healthy controls and 26 with CKD (IRIS Stage 2: n = 8; Stage 3: n = 9; Stage 4: n = 9). Serum and urinary concentrations of blood urea nitrogen, creatinine, symmetric dimethylarginine, phosphorus, urine protein-to-creatinine ratio and biomarkers (FGF-23, TGF-β1, PGC-1α, nitric oxide [NO], malondialdehyde [MDA]) were measured.\nRESULTS: Urinary biomarkers were higher in CKD cats than controls (p = 0.0001). In Stage 2 CKD, urinary TGF-β1, FGF-23, NO and MDA showed outstanding discrimination (AUC > 0.900), while PGC-1α performed excellently (AUC: 0.861). In CKD Stages 3 and 4, all urinary biomarkers showed outstanding discriminatory ability (AUC > 0.900). Urinary biomarkers demonstrated excellent-outstanding diagnostic performance (AUC: 0.861-1.000), whereas serum biomarkers performed poorly (AUC < 0.700).\nLIMITATIONS: The study is limited by the small number of cats in each CKD stage group and the lack of histopathological confirmation of fibrosis.\nCONCLUSION: Urinary FGF-23, TGF-β and PGC-1α may provide insights into CKD-related pathophysiological processes, including alterations in phosphorus metabolism and fibrotic signalling pathways, in cats with CKD.",
+    "journal": "Vet Rec",
+    "year": "2026",
+    "doi": "10.1002/vetr.71374",
+    "authors": "Maden M et al.",
+    "topic": "腎臓",
+    "date_added": "2026-12-15"
   }
 ]
