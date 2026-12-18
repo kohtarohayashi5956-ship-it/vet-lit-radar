@@ -4618,5 +4618,38 @@
     "authors": "Cho GB et al.",
     "topic": "腎臓",
     "date_added": "2026-12-17"
+  },
+  {
+    "pmid": "43201140",
+    "title": "Effect of renin-angiotensin-aldosterone system inhibition on serum erythropoietin in dogs with proteinuric chronic kidney disease.",
+    "abstract": "INTRODUCTION: The renin-angiotensin-aldosterone system (RAAS) affects erythropoiesis through pathways dependent or independent of serum erythropoietin concentration. Inhibitors of this system are often prescribed to dogs with proteinuric chronic kidney disease (CKD). This retrospective study aimed at describing the effects of treatment with enalapril (0.5 mg/kg PO q12h) or telmisartan (1.0 mg/kg PO q24h) on serum erythropoietin concentrations in these dogs.\nMETHODS: Serum erythropoietin concentration was measured in banked serum samples from a previous clinical trial, during which dogs with proteinuric CKD were randomized to receive enalapril or telmisartan and monitored for changes in hematocrit. Serum erythropoietin concentrations were measured by a commercial laboratory on samples obtained before and after 7 and 30 days of treatment. Hematocrit and serum erythropoietin concentrations (with or without adjustment for hematocrit) at follow-up were compared to pre-treatment baseline using a paired Wilcoxon test and linear mixed models, respectively.\nRESULTS: From the previous clinical trial, 33 dogs with proteinuric CKD had serum samples available and were included in this study. In dogs treated with telmisartan, serum erythropoietin concentrations were lower on treatment day 7 compared to baseline (percentage change with hematocrit adjustment, -32.9% [95% CI, -49.1% to -11.7%], p = 0.003; percentage change without hematocrit adjustment, -32.7% [95% CI, -48.7% to -11.7%], p = 0.003). Hematocrit was mildly decreased on day 30 compared to baseline (median change, -3.0%; p = 0.012).\nDISCUSSION: Overall, our data suggest that proteinuric dogs treated with telmisartan experience a transient decrease in serum erythropoietin and a subsequent, mild decrease in hematocrit. Causality, clinical significance, and longer-term temporal pattern of the observed changes cannot be determined in this retrospective study.",
+    "journal": "Front Vet Sci",
+    "year": "2026",
+    "doi": "10.3389/fvets.2026.1996082",
+    "authors": "Huang JHC et al.",
+    "topic": "腎臓",
+    "date_added": "2026-12-18"
+  },
+  {
+    "pmid": "43198178",
+    "title": "Respiratory rates recorded by a smart collar show negative mean bias compared to visually counted respiratory rates in hospitalized cats.",
+    "abstract": "OBJECTIVE: To compare the respiratory rate (RR) obtained by a commercially available smart collar sensor to the gold standard of visually counted RR in hospitalized cats and to assess factors related to the accuracy and functionality of the smart collar.\nMETHODS: Cats were prospectively enrolled at a veterinary teaching hospital from June through October 2025 if they were expected to be hospitalized for at least 24 hours, were able to wear a collar, and were not experiencing life-threatening respiratory distress or infectious disease. A smart collar was placed, and a video camera was mounted in the cage. Respiratory rates were visually counted for 1 minute at timestamps that corresponded with timestamps of RR recorded by the collar. Difference analysis was performed to assess agreement between methods.\nRESULTS: 19 cats were enrolled, and 17 cats had at least 2 collar-recorded RRs in 24 hours. There was a mean bias of -1.5 breaths/min at an average visually counted RR of 20.7 breaths/min (95% prediction interval, -7.9 to 4.9 breaths/min) when comparing the collar-recorded RR to visually counted RR.\nCONCLUSIONS: The sensor demonstrated a negative bias compared to visually counted RR in hospitalized cats, with wide limits of agreement.\nCLINICAL RELEVANCE: The smart collar could be a useful tool for owners to monitor resting RR in cats at home, provided that the mean difference and limits of agreement are considered when making clinical decisions. Additional research is warranted in cats in a home environment and with a wider range of RRs.",
+    "journal": "Am J Vet Res",
+    "year": "2026",
+    "doi": "10.2460/ajvr.26.10.0435",
+    "authors": "Nelson H et al.",
+    "topic": "その他",
+    "date_added": "2026-12-18"
+  },
+  {
+    "pmid": "43198172",
+    "title": "Whole-genome characterization of canine parvovirus type 2c from southwestern Nigeria identifies VP2 substitutions in surface-exposed loops.",
+    "abstract": "OBJECTIVE: This study used whole-genome sequencing to characterize canine parvovirus (CPV) associated with enteritis in southwestern Nigeria.\nMETHODS: Fecal samples were collected from dogs ≤ 2 years old with clinical signs of parvoviral enteritis at veterinary clinics in the states of Oyo, Lagos, and Ogun in southwestern Nigeria from January to December 2025. Canine parvovirus was confirmed by PCR of a 350-bp fragment of the viral protein 2 (VP2) gene. Four PCR-positive samples (vaccinated and unvaccinated fatal cases with high-quality amplicons) underwent Sanger whole-genome sequencing, phylogenetic comparison with field and vaccine references, and AlphaFold2 modeling of the VP2 capsid protein (via ColabFold), with structures visualized in PyMOL, version 2.5 (Schrödinger LLC).\nRESULTS: Of 65 fecal samples collected, 61 (93.9%) were PCR positive. All 4 sequenced genomes were CPV-2c (VP2 residue 426E), shared 99.55% to 99.78% nucleotide identity, and formed a monophyletic subclade within contemporary Asian-lineage CPV-2c, distinct from older European and vaccine reference sequences. These 4 genomes do not estimate subtype prevalence among the other PCR-positive dogs. Models placed substitutions in or near surface-exposed VP2 loops without major capsid distortion.\nCONCLUSIONS: 4 sequenced isolates from affected dogs in southwestern Nigeria were contemporary Asian-lineage CPV-2c with shared VP2 substitutions. They do not establish regional subtype prevalence. Antigenic impact and vaccine cross-protection were not measured.\nCLINICAL RELEVANCE: Continued CPV surveillance in southwestern Nigeria is warranted, as is experimental testing of whether current vaccines neutralize these field viruses.",
+    "journal": "Am J Vet Res",
+    "year": "2026",
+    "doi": "10.2460/ajvr.26.09.0384",
+    "authors": "Adebowale EA et al.",
+    "topic": "消化器",
+    "date_added": "2026-12-18"
   }
 ]
