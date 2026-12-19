@@ -4651,5 +4651,16 @@
     "authors": "Adebowale EA et al.",
     "topic": "消化器",
     "date_added": "2026-12-18"
+  },
+  {
+    "pmid": "43210927",
+    "title": "Frequency of the STAT5BN642H mutation in feline indolent T cell neoplasms.",
+    "abstract": "BACKGROUND: A mutation in the transcription factor STAT5B (STAT5BN642H) occurs in feline low-grade intestinal T-cell lymphoma (LGITL). This mutation is frequently seen in human T-cell lymphoma/leukemia and is an oncogenic driver mutation.\nHYPOTHESIS/OBJECTIVES: The goal of this study was to develop an assay for detection and determine the prevalence of STAT5BN642H in 2 feline indolent T-cell neoplasms-LGITL and T-cell leukemia.\nANIMALS: Forty-one cats with LGITL and 34 cats without LGITL were used in this retrospective study.\nMETHODS: Retrospective, case-control study of convenience sample of archived tissues. An LGITL case was determined by a definitive histology and a clonally rearranged T cell receptor gene. Control cats without LGITL were established by lack of histologic evidence of neoplasia and a polyclonal T cell receptor result. A droplet-digital PCR (ddPCR) assay was developed that allowed detection at a ratio of 1 mutant (MT) to 1960 wild-type (WT) alleles in intestinal biopsy tissue and 1 MT to 6666 WT alleles in the blood.\nRESULTS: Seventy-three percent and 50% of feline LGITL and T-cell leukemia, respectively, carried STAT5BN642H. The mutation was found in 0/31 control cat blood and 6% (2/34) of control cat intestine. In the blood, the fractional abundance of the mutation tentatively fits a model indicating heterozygosity or homozygosity.\nCONCLUSIONS AND CLINICAL IMPORTANCE: A high percentage of cats with indolent T-cell neoplasms carry the driver mutation STAT5BN642H. Droplet-digital PCR is a simple and sensitive method of detection and can be used to evaluate the role of the mutation in pathogenesis, diagnosis, and therapy.",
+    "journal": "J Vet Intern Med",
+    "year": "2026",
+    "doi": "10.1093/jvimsj/aalag336",
+    "authors": "Burnett R et al.",
+    "topic": "リンパ腫",
+    "date_added": "2026-12-19"
   }
 ]
