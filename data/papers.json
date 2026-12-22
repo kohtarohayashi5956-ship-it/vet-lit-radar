@@ -4662,5 +4662,27 @@
     "authors": "Burnett R et al.",
     "topic": "リンパ腫",
     "date_added": "2026-12-19"
+  },
+  {
+    "pmid": "43218936",
+    "title": "Mitral valve-associated mass-like lesion with leaflet restriction and presumed pulmonary oedema in a dog.",
+    "abstract": "",
+    "journal": "J Small Anim Pract",
+    "year": "2026",
+    "doi": "10.1111/jsap.70237",
+    "authors": "Lee GH et al.",
+    "topic": "MMVD",
+    "date_added": "2026-12-22"
+  },
+  {
+    "pmid": "43218041",
+    "title": "Bedinvetmab, an Anti-Nerve Growth Factor Monoclonal Antibody, Improves Pain Management and Urinary Parameters in Small-Breed Dogs with Concurrent Osteoarthritis and Urolithiasis: A Randomized Controlled Trial.",
+    "abstract": "Osteoarthritis (OA) is a leading cause of chronic pain in dogs, and pain-related reductions in mobility and water intake have been proposed to increase the risk of urolithiasis. This randomized controlled trial evaluated the analgesic efficacy of bedinvetmab, an anti-nerve growth factor monoclonal antibody (anti-NGF mAb), in small-breed dogs with OA and a history of surgically removed cystic calculi, and investigated whether pain relief was accompanied by changes in urine specific gravity (USG) and urine pH. A total of 32 dogs were analyzed: 22 received bedinvetmab (0.5-1mg/kg subcutaneously on Days 0 and 30) and 10 served as untreated controls. On Days 0, 30, and 60, owners blinded to group allocation completed the Liverpool Osteoarthritis in Dogs (LOAD) and Canine Brief Pain Inventory (CBPI) questionnaires, and urinalysis was performed. Compared with controls, treated dogs had significantly lower LOAD scores and CBPI pain severity and pain interference scores on Days 30 and 60 (all P < 0.001), and 20/22 treated dogs (91%) met the CBPI criteria for treatment success by Day 30. In treated dogs, USG decreased (mean, 1.029 to 1.022) and urine pH increased (mean, 6.1 to 6.7) over time, whereas neither changed in controls; between groups, USG differed only on Day 60 (P = 0.025), and urine pH did not differ at any time point. Bedinvetmab provided clinically relevant analgesia in small-breed dogs with OA and a history of urolithiasis and was associated with modestly more dilute urine. Whether this reduces urolithiasis recurrence requires further study.",
+    "journal": "Vet J",
+    "year": "2026",
+    "doi": "10.1016/j.tvjl.2026.107011",
+    "authors": "Kamil FI et al.",
+    "topic": "免疫療法",
+    "date_added": "2026-12-22"
   }
 ]
