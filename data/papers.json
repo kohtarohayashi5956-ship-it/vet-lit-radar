@@ -4761,5 +4761,38 @@
     "authors": "Reagan KL et al.",
     "topic": "FIP",
     "date_added": "2026-12-23"
+  },
+  {
+    "pmid": "43237433",
+    "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
+    "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
+    "journal": "J Vet Intern Med",
+    "year": "2026",
+    "doi": "10.1093/jvimsj/aalag333",
+    "authors": "Goodrich S et al.",
+    "topic": "MMVD",
+    "date_added": "2026-12-25"
+  },
+  {
+    "pmid": "43237389",
+    "title": "Interpreting venous partial pressure of carbon dioxide in dogs with chronic kidney disease.",
+    "abstract": "",
+    "journal": "Vet Rec",
+    "year": "2027",
+    "doi": "10.1002/vetr.71576",
+    "authors": "Perini-Perera S",
+    "topic": "腎臓",
+    "date_added": "2026-12-25"
+  },
+  {
+    "pmid": "43235779",
+    "title": "Ionised and total magnesium concentrations in healthy senior cats and cats with chronic kidney disease.",
+    "abstract": "BACKGROUND: Disturbances in magnesium homeostasis are associated with increased mortality in cats with chronic kidney disease (CKD) and are currently assessed using total magnesium (tMg). This study aimed to establish a reference interval for whole-blood ionised magnesium (iMg) in healthy senior cats and to evaluate magnesium derangements in cats with azotaemic CKD.\nMETHODS: This was a prospective cross-sectional study. The reference interval for iMg was established from a cohort of healthy senior cats (n = 103). The magnesium status of cats with azotaemic CKD (n = 61) was classified using iMg and tMg, with agreement assessed using weighted Cohen's kappa.\nRESULTS: The iMg reference interval in healthy cats was 0.48-0.75 mmol/L. Magnesium derangements were identified in 13.1% of cats with azotaemic CKD. iMg and tMg showed a moderate positive correlation (rs = 0.62; p < 0.001), but only fair agreement (weighted κ = 0.26; p = 0.032). Among cats with ionised hypomagnesaemia, 85.7% had tMg within the reference interval, while 50% of cats with ionised hypermagnesaemia had tMg within the reference interval.\nLIMITATIONS: Neither tMg nor iMg accurately reflects total body magnesium status. The clinical value of measuring iMg in cats remains to be determined.\nCONCLUSION: tMg may not reliably identify iMg abnormalities in cats with CKD, as most cats with ionised hypo- or hypermagnesaemia had tMg concentrations within the reference interval.",
+    "journal": "Vet Rec",
+    "year": "2026",
+    "doi": "10.1002/vetr.71545",
+    "authors": "Tang PK et al.",
+    "topic": "腎臓",
+    "date_added": "2026-12-25"
   }
 ]
