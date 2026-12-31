@@ -4893,5 +4893,27 @@
     "authors": "Canale A et al.",
     "topic": "リンパ腫",
     "date_added": "2026-12-29"
+  },
+  {
+    "pmid": "43256221",
+    "title": "Short-term clinical and biochemical response to twice-daily premixed insulin (30% regular and 70% NPH) in newly diagnosed diabetic dogs monitored using flash glucose monitoring: a pilot study.",
+    "abstract": "INTRODUCTION: Canine diabetes mellitus is a common endocrine disorder requiring lifelong insulin therapy and regular glycemic monitoring. This pilot study evaluated the short-term clinical response to twice-daily premixed insulin (30% regular insulin and 70% NPH) in newly diagnosed diabetic dogs using flash glucose monitoring (FGM).\nMETHODS: Eight newly diagnosed diabetic dogs received premixed insulin subcutaneously at an initial dose of 0.5 IU/kg twice daily. Flash glucose monitoring was performed over 14 days to assess glycemic response. Serum fructosamine, insulin, thyroid hormones (TT3, TT4, and fT4), and cortisol concentrations were measured. Clinical signs, body weight, and metabolic parameters were evaluated before and after treatment.\nRESULTS: All eight dogs showed clinical improvement, including reduced polyuria and polydipsia, improved appetite and activity, and better body condition. Mean body weight increased by 7.37%. Mean blood glucose decreased from 464.80 ± 134.71 mg/dL to 193.40 ± 14.35 mg/dL, although the difference was not statistically significant (p = 0.1068). Serum fructosamine decreased significantly from 542.00 ± 73.61 to 360.80 ± 39.76 μmol/L (p = 0.0311). Serum insulin increased significantly from 2.75 ± 1.26 to 4.30 ± 1.45 ng/mL (p = 0.0250), although interpretation was limited by exogenous insulin administration. Changes in thyroid hormones and cortisol were not statistically significant.\nDISCUSSION: Twice-daily premixed insulin was associated with improved clinical signs and fructosamine concentrations during the 14-day observation period. However, the small sample size, absence of a control group, and short follow-up limit conclusions regarding treatment efficacy and safety. Larger controlled studies are warranted to establish its clinical utility.",
+    "journal": "Front Vet Sci",
+    "year": "2026",
+    "doi": "10.3389/fvets.2026.1921825",
+    "authors": "Galdhar CN et al.",
+    "topic": "甲状腺",
+    "date_added": "2026-12-31"
+  },
+  {
+    "pmid": "43255674",
+    "title": "KINE-101, a synthetic 9-amino-acid peptide, ameliorates DSS-induced experimental colitis in dogs.",
+    "abstract": "INTRODUCTION: Canine chronic inflammatory enteropathy (CIE) is characterized by persistent or recurrent gastrointestinal signs and chronic intestinal inflammation. The role of dysregulated immune responses in its pathogenesis is increasingly recognized, yet therapeutic options remain limited, highlighting the need for novel immunomodulatory strategies. In this study, we evaluated the therapeutic potential of KINE-101, a synthetic immunomodulatory peptide consisting of 9 amino acids, in a canine dextran sulfate sodium (DSS)-induced colitis model.\nMETHODS: The activity of KINE-101 was initially evaluated in activated mouse regulatory T cells (Tregs) in vitro and in a murine DSS-induced colitis model. Its effects were subsequently studied in a canine DSS-induced colitis model measuring clinical disease activity, serial endoscopic changes, histopathological inflammation, serum C-reactive protein (CRP) concentrations, and cytotoxic T-lymphocyte-associated protein 4 (CTLA-4) expression in peripheral CD3+CD4+Foxp3+ Tregs.\nRESULTS: KINE-101 increased CTLA-4 expression in activated murine Tregs and attenuated disease activity and colon shortening in murine DSS colitis. In the canine model, KINE-101 significantly reduced disease activity index (DAI) scores, with improvement in DAI bleeding score being a prominent component of the clinical response. KINE-101 also significantly reduced serum CRP concentrations during the acute inflammation phase. Concurrently, KINE-101 significantly increased CTLA-4+ Treg frequency and CTLA-4 expression in peripheral Tregs.\nDISCUSSION: KINE-101 attenuated clinical disease activity, including gastrointestinal bleeding, and reduced systemic inflammation in canine DSS-induced colitis, with increased CTLA-4 expression in Tregs. These results, along with the therapeutic and immunological findings in murine experimental systems, provide preliminary evidence supporting further investigation of KINE-101 as an immunomodulatory therapeutic candidate for canine chronic inflammatory enteropathy.",
+    "journal": "Front Vet Sci",
+    "year": "2026",
+    "doi": "10.3389/fvets.2026.1980900",
+    "authors": "Park SB et al.",
+    "topic": "消化器",
+    "date_added": "2026-12-31"
   }
 ]
